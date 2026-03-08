@@ -1,0 +1,3 @@
+# Ignore unity files until I figure out how to handle dependencies
+unity
+**/build
